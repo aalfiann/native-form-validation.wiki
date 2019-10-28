@@ -2,6 +2,7 @@ Welcome to the native-form-validation wiki!
 
 ## Table of Contents
 - [Getting Started](#getting-started)
+- [Method](#method)
 
 ### Getting Started
 
@@ -17,10 +18,10 @@ $ npm install native-form-validation
 
 #### Usage
 ```javascript
-var FV = new FormValidation();
+var form = new FormValidation();
 
 // Set the rules
-FV.rules({
+form.rules({
     username: {
         required: true,
         message: 'Username must be min 3-20 chars!',
@@ -44,10 +45,37 @@ FV.rules({
 });
 
 // Validate
-FV.validate();
+form.validate();
 
 // is Valid
-if(FV.isValid()) {
+if(form.isValid()) {
     // run your code
 }
 ```
+
+### Method
+- [form.rules(options)](#formrules) - Set the rules for validation.
+
+
+#### form.rules(options)
+First we have to create the rules for form validation.  
+
+Example:
+```javascript
+form.rules({
+  username: {
+    required: true,
+    message: 'Username must be min 3-20 chars!',
+    minLength:3,
+    maxLength:20,
+    errorPlace:'username-error',
+    errorAddClass: {
+      username_group:'has-danger',
+      username:'is-invalid'
+    }
+  });
+```
+Based from example above, now we explain the available options in `form.rules()`.
+#### Options in form.rules()
+- **username** {object} : Create rules for username. username is the element id from input tags.
+- **required** {bool} : Make sure the input is not empty. [`optional`]
