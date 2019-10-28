@@ -1,4 +1,4 @@
-Welcome to the native-form-validation wiki!
+Welcome to the `native-form-validation` wiki!
 
 ## Table of Contents
 - [Getting Started](#getting-started)
@@ -134,4 +134,4 @@ $('#username').on('keyup', function() {
 ```
 
 ### Live Example
-With live example, hope will make easier you to understand. Check this [link](https://jsfiddle.net/aalfiann/6r4mtcfe/19/)
+I have made simple live example with `Bootstrap 4`. Hope this will make easier you to understand. Check this [link](https://jsfiddle.net/aalfiann/6r4mtcfe/19/)
