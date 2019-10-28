@@ -54,10 +54,10 @@ if(form.isValid()) {
 ```
 
 ### Method
-- [form.rules(options)](#formrules) - Set the rules for validation.
-- [Options in form.rules)](#optionsinformrules) - Describe the available options in `form.rules()`.
+- [form.rules(options)](#formrulesoptions) - Set the rules for validation.
+- [Options in form.rules)](#options-in-formrules) - Describe the available options in `form.rules()`.
 - [form.validate(callback)](#formvalidatecallback) - Make validation.
-- [form.isValid()](#formisvalid) - Determine if validation is valid or not.
+- [form.isValid()](#formisvalid) - Determine if validation has valid or not.
 
 
 #### form.rules(options)
@@ -89,3 +89,25 @@ Based from example above, now we explain the available options in `form.rules()`
 - **errorAddClass** {object} : Add custom error class into element. [`optional`]
 - **regex** {regex} : Create validation based on regex. See this [example](#). [`optional`]
 - **method** {function} : Create custom validation without regex. See this [example](#). [`optional`]
+
+### form.validate(callback)
+Make validation based on rules.
+- callback(error) : Callback is to show the error validation. [`optional`]  
+
+Example:
+```javascript
+form.validation(function(error) {
+  if(error) {
+    // you are able to customize the element style form based on error validation object.
+  }
+});
+```
+
+### form.isValid()
+Determine if validation has valid or not.  
+
+Example:
+```javascript
+form.isValid(); 
+// return boolean
+```
