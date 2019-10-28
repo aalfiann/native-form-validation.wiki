@@ -108,7 +108,7 @@ Make validation based on rules.
 
 Example:
 ```javascript
-form.validation(function(error) {
+form.validate(function(error) {
   if(error) {
     // you are able to customize the element style form based on error validation object.
   }
