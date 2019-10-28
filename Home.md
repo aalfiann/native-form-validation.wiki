@@ -55,6 +55,9 @@ if(form.isValid()) {
 
 ### Method
 - [form.rules(options)](#formrules) - Set the rules for validation.
+- [Options in form.rules)](#optionsinformrules) - Describe the available options in `form.rules()`.
+- [form.validate(callback)](#formvalidatecallback) - Make validation.
+- [form.isValid()](#formisvalid) - Determine if validation is valid or not.
 
 
 #### form.rules(options)
@@ -76,6 +79,13 @@ form.rules({
   });
 ```
 Based from example above, now we explain the available options in `form.rules()`.
-#### Options in form.rules()
+### Options in form.rules()
 - **username** {object} : Create rules for username. username is the element id from input tags.
 - **required** {bool} : Make sure the input is not empty. [`optional`]
+- **message** {string} : Customize the error message. [`optional`]
+- **minLength** {int} : Make sure the input has {`minLength`} of chars. [`optional`]
+- **maxLength** {int} : Make sure the input not more than {`maxLength`} of chars. [`optional`]
+- **errorPlace** {string} : Display the error text into spesific element. [`optional`]
+- **errorAddClass** {object} : Add custom error class into element. [`optional`]
+- **regex** {regex} : Create validation based on regex. See this [example](#). [`optional`]
+- **method** {function} : Create custom validation without regex. See this [example](#). [`optional`]
