@@ -82,7 +82,7 @@ form.rules({
 ```
 Based from example above, now we explain the available options in `form.rules()`.
 ### Options in form.rules()
-- **username** {object} : Create rules for username. username is the element id from input tags.
+- **element** {object} : Create rules for element. If you want to set rules for **username** see above example.
 - **required** {bool} : Make sure the input is not empty. Default is `false`. [`optional`]
 - **trim** {bool} : Sanitize space and whitespace on first and tail. Default is `true`. [`optional`]
 - **message** {string} : Customize the error text message. [`optional`]
