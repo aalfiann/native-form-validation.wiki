@@ -3,6 +3,7 @@ Welcome to the native-form-validation wiki!
 ## Table of Contents
 - [Getting Started](#getting-started)
 - [Method](#method)
+- [Live Example](#live-example)
 
 ### Getting Started
 
@@ -88,8 +89,8 @@ Based from example above, now we explain the available options in `form.rules()`
 - **maxLength** {int} : Make sure the input not more than {`maxLength`} of chars. [`optional`]
 - **errorPlace** {string} : Display the error text into spesific element. [`optional`]
 - **errorAddClass** {object} : Add custom error class into element. [`optional`]
-- **regex** {regex} : Create validation based on regex. See this [example](#). [`optional`]
-- **method** {function} : Create custom validation without regex. See this [example](#). [`optional`]
+- **regex** {regex} : Create validation based on regex. See this [example](#live-example). [`optional`]
+- **method** {function} : Create custom validation without regex. See this [example](#live-example). [`optional`]
 
 ### form.validate(callback)
 Make validation based on rules.
@@ -130,3 +131,6 @@ $('#username').on('keyup', function() {
   form.element('username').validate();
 });
 ```
+
+### Live Example
+With live example, hope will make easier you to understand. Check this [link](https://jsfiddle.net/aalfiann/6r4mtcfe/19/)
