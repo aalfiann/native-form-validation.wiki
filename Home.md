@@ -95,7 +95,7 @@ Based from example above, now we explain the available options in `form.rules()`
 
 ### form.validate(callback)
 Make validation based on rules.
-- callback(error) : Callback is to show the error validation. [`optional`]  
+- **callback(error)** : Callback is to show the error validation. [`optional`]  
 
 Example:
 ```javascript
@@ -111,13 +111,14 @@ Determine if validation has valid or not.
 
 Example:
 ```javascript
-form.isValid(); 
-// return boolean
+if(form.isValid()) {
+  // call ajax submit
+}
 ```
 
 ### form.element(id)
 Make validation for single element. If you have set the rules for many element then if you want to validate for single element, for example if you want to play around in event.
-- id {string} : the name of element id.  
+- **id** {string} : the name of element id.  
 
 Example:
 ```javascript
