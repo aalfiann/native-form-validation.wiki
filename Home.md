@@ -9,10 +9,10 @@ Welcome to the `native-form-validation` wiki!
 ### Why I should use this?
 There is a lot of `Form Validation`, but mostly of them was created for `jQuery` and too bloated.  
 So here is the reason why `native-form-validation` was created:
-- Reusable
-- Universal (work for most JavaScript UI framework)
-- Lightweight (minified size only 4Kb)
-- Native ES5 Standard ([support for old browser](https://www.w3schools.com/js/js_versions.asp))
+- Simple and Customizable.
+- Universal (work for most JavaScript UI framework).
+- Lightweight (minified size only 4Kb).
+- Native ES5 Standard ([support for old browser](https://www.w3schools.com/js/js_versions.asp)).
 
 ### Getting Started
 
