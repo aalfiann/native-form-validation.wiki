@@ -58,6 +58,7 @@ if(form.isValid()) {
 - [Options in form.rules)](#options-in-formrules) - Describe the available options in `form.rules()`.
 - [form.validate(callback)](#formvalidatecallback) - Make validation.
 - [form.isValid()](#formisvalid) - Determine if validation has valid or not.
+- [form.element(id)](#formelementid) - Make validation for single element.
 
 
 #### form.rules(options)
@@ -110,4 +111,22 @@ Example:
 ```javascript
 form.isValid(); 
 // return boolean
+```
+
+### form.element(id)
+Make validation for single element. If you have set the rules for many element then if you want to validate for single element, for example if you want to play around in event.
+- id {string} : the name of element id.  
+
+Example:
+```javascript
+// Vanilla
+var input = document.getElementById('username'); 
+input.addEventListener('keyup', function(e){
+  form.element('username').validate();
+});
+
+// jQuery
+$('#username').on('keyup', function() {
+  form.element('username').validate();
+});
 ```
