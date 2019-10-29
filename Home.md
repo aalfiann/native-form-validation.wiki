@@ -10,10 +10,10 @@ Welcome to the `native-form-validation` wiki!
 There is a lot of `Form Validation`, but mostly of them was created for `jQuery` and too bloated.  
 So here is the reason why `native-form-validation` was created:
 - Simple and Customizable.
-- Native (work for most all JavaScript UI framework).
 - Lightweight (minified size only 4Kb).
+- No hidden or silent magic in submit.
+- Native (work for most all JavaScript UI framework).
 - Use ES5 Standard ([support for old browser](https://caniuse.com/#search=es5)).
-- No hidden or silent magic in submit (ex. page redirects with async await).
 
 ### Getting Started
 
