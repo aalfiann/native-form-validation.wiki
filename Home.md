@@ -159,4 +159,4 @@ $('#username').on('keyup', function() {
 ```
 
 ### Live Example
-I have made simple live example with `Bootstrap 4`. Hope this will make easier you to understand. Check this [link](https://jsfiddle.net/aalfiann/6r4mtcfe/19/)
+I have made simple live example with `Bootstrap 4`. Hope this will make easier you to understand. Check this [link](https://jsfiddle.net/aalfiann/6r4mtcfe/20/)
