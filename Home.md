@@ -10,20 +10,35 @@ Welcome to the `native-form-validation` wiki!
 There is a lot of `Form Validation`, but mostly of them was created for `jQuery` and too bloated.  
 So here is the reason why `native-form-validation` was created:
 - Simple and Customizable.
-- Universal (work for most all JavaScript UI framework).
+- Native (work for most all JavaScript UI framework).
 - Lightweight (minified size only 4Kb).
-- Native ES5 Standard ([support for old browser](https://www.w3schools.com/js/js_versions.asp)).
+- Use ES5 Standard ([support for old browser](https://www.w3schools.com/js/js_versions.asp)).
 
 ### Getting Started
 
 #### Install using NPM
 ```bash
 $ npm install native-form-validation
+
+// then use with path
+<script src="node_modules/native-form-validation/dist/formvalidation.min.js"></script>
 ```
 
 **Or simply use with CDN**
 ```html
-<script src="https://cdn.jsdelivr.net/npm/native-form-validation@1.0.0/dist/formvalidation.min.js"></script>
+<!-- Always get the latest version -->
+<!-- Not recommended for production sites! -->
+<script src="https://cdn.jsdelivr.net/npm/native-form-validation/dist/formvalidation.min.js"></script>
+
+<!-- Get minor updates and patch fixes within a major version -->
+<script src="https://cdn.jsdelivr.net/npm/native-form-validation@1/dist/formvalidation.min.js"></script>
+
+<!-- Get patch fixes within a minor version -->
+<script src="https://cdn.jsdelivr.net/npm/native-form-validation@1.0/dist/formvalidation.min.js"></script>
+
+<!-- Get a specific version -->
+<!-- Recommended for production sites! -->
+<script src="https://cdn.jsdelivr.net/npm/native-form-validation@1.0.1/dist/formvalidation.min.js"></script>
 ```
 
 #### Usage
