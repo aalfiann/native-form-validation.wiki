@@ -15,6 +15,8 @@ So here is the reason why `native-form-validation` was created:
 - Native (work for most all JavaScript UI framework).
 - Use ES5 Standard ([support for old browser](https://caniuse.com/#search=es5)).
 
+> [Back to top](#table-of-contents)
+
 ### Getting Started
 
 #### Install using NPM
@@ -79,6 +81,8 @@ if(form.isValid()) {
 }
 ```
 
+> [Back to top](#table-of-contents)
+
 ### Method
 - [form.rules(options)](#formrulesoptions) - Set the rules for validation.
 - [Options in form.rules)](#options-in-formrules) - Describe the available options in `form.rules()`.
@@ -118,6 +122,8 @@ Based from example above, now we explain the available options in `form.rules()`
 - **regex** {regex} : Create validation based on regex. See this [example](#live-example). [`optional`]
 - **method** {function} : Create custom validation without regex. See this [example](#live-example). [`optional`]
 
+> [Back to method](#method)
+
 ### form.validate(callback)
 Make validation based on rules.
 - **callback(error)** : Callback is to show the error validation. [`optional`]  
@@ -131,6 +137,8 @@ form.validate(function(error) {
 });
 ```
 
+> [Back to method](#method)
+
 ### form.isValid()
 Determine if validation has valid or not.  
 
@@ -140,6 +148,8 @@ if(form.isValid()) {
   // call ajax submit
 }
 ```
+
+> [Back to method](#method)
 
 ### form.element(id)
 Make validation for single element. If you have set the rules for many element then if you want to validate for single element, for example if you want to play around in event.
@@ -159,5 +169,9 @@ $('#username').on('keyup', function() {
 });
 ```
 
+> [Back to method](#method)
+
 ### Live Example
 I have made simple live example with `Bootstrap 4`. Hope this will make easier you to understand. Check this [link](https://jsfiddle.net/aalfiann/6r4mtcfe/20/)
+
+> [Back to top](#table-of-contents)
