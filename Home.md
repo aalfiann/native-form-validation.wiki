@@ -12,7 +12,7 @@ So here is the reason why `native-form-validation` was created:
 - Simple and Customizable.
 - Native (work for most all JavaScript UI framework).
 - Lightweight (minified size only 4Kb).
-- Use ES5 Standard ([support for old browser](https://www.w3schools.com/js/js_versions.asp)).
+- Use ES5 Standard ([support for old browser](https://caniuse.com/#search=es5)).
 
 ### Getting Started
 
