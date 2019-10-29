@@ -13,7 +13,7 @@ So here is the reason why `native-form-validation` was created:
 - Native (work for most all JavaScript UI framework).
 - Lightweight (minified size only 4Kb).
 - Use ES5 Standard ([support for old browser](https://caniuse.com/#search=es5)).
-- No hidden or silent magic in submit (ex. async await before redirects).
+- No hidden or silent magic in submit (ex. page redirects with async await).
 
 ### Getting Started
 
