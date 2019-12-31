@@ -172,6 +172,6 @@ $('#username').on('keyup', function() {
 > [Back to method](#method)
 
 ### Live Example
-I have made simple live example with `Bootstrap 4`. Hope this will make easier you to understand. Check this [link](https://jsfiddle.net/aalfiann/6r4mtcfe/20/)
+I have made simple live example with `Bootstrap 4`. Hope this will make easier you to understand. Check this [link](https://jsfiddle.net/aalfiann/6r4mtcfe/22/)
 
 > [Back to top](#table-of-contents)
