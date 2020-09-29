@@ -159,12 +159,12 @@ Example:
 ```javascript
 // Vanilla
 var input = document.getElementById('username'); 
-input.addEventListener('keyup', function(e){
+input.addEventListener('blur', function(e){
   form.element('username').validate();
 });
 
 // jQuery
-$('#username').on('keyup', function() {
+$('#username').on('blur', function() {
   form.element('username').validate();
 });
 ```
