@@ -172,6 +172,6 @@ $('#username').on('blur', function() {
 > [Back to method](#method)
 
 ### Live Example
-I have made simple live example with `Bootstrap 4`. Hope this will make easier you to understand. Check this [link](https://jsfiddle.net/aalfiann/6r4mtcfe/22/)
+I have made simple live example with `Bootstrap 4`. Hope this will make easier you to understand. Check this [link JSFiddle](https://jsfiddle.net/aalfiann/6r4mtcfe/24/)
 
 > [Back to top](#table-of-contents)
