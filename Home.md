@@ -4,7 +4,7 @@ Welcome to the `native-form-validation` wiki!
 - [Why I should use this?](#why-i-should-use-this)
 - [Getting Started](#getting-started)
 - [Method](#method)
-- [Live Example](#live-example)
+- [Live Example](#live-example) - [JSFiddle](https://jsfiddle.net/aalfiann/6r4mtcfe/25/)
 
 ### Why I should use this?
 There is a lot of `Form Validation`, but mostly of them was created for `jQuery` and too bloated.  
@@ -172,6 +172,6 @@ $('#username').on('blur', function() {
 > [Back to method](#method)
 
 ### Live Example
-I have made simple live example with `Bootstrap 4`. Hope this will make easier you to understand. Check this [link JSFiddle](https://jsfiddle.net/aalfiann/6r4mtcfe/24/)
+I have made simple live example with `Bootstrap 4`. Hope this will make easier you to understand. Check this [link JSFiddle](https://jsfiddle.net/aalfiann/6r4mtcfe/25/)
 
 > [Back to top](#table-of-contents)
