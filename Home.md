@@ -27,7 +27,7 @@ $ npm install native-form-validation
 const FormValidation = require('native-form-validation');
 
 // or load using import in typescript
-import * as FormValidation from 'native-form-validation';
+import FormValidation from 'native-form-validation';
 
 // or load use with path for client side
 <script src="node_modules/native-form-validation/dist/formvalidation.min.js"></script>
@@ -47,7 +47,7 @@ import * as FormValidation from 'native-form-validation';
 
 <!-- Get a specific version -->
 <!-- Recommended for production sites! -->
-<script src="https://cdn.jsdelivr.net/npm/native-form-validation@1.1.0/dist/formvalidation.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/native-form-validation@1.1.1/dist/formvalidation.min.js"></script>
 ```
 
 #### Usage
