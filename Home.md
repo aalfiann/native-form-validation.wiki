@@ -13,7 +13,7 @@ So here is the reason why `native-form-validation` was created:
 - Lightweight (minified and gzipped size only **1Kb**).
 - No hidden or silent magic in submit.
 - Native (work for most all JavaScript UI framework).
-- Use ES5 Standard ([support for old browser](https://caniuse.com/#search=es5)).
+- Build to follow ES5 Standard ([support for old browser](https://caniuse.com/#search=es5)).
 
 > [Back to top](#table-of-contents)
 
@@ -23,7 +23,13 @@ So here is the reason why `native-form-validation` was created:
 ```bash
 $ npm install native-form-validation
 
-// then use with path
+// load using require in nodejs
+const FormValidation = require('native-form-validation');
+
+// or load using import in typescript
+import * as FormValidation from 'native-form-validation';
+
+// or load use with path for client side
 <script src="node_modules/native-form-validation/dist/formvalidation.min.js"></script>
 ```
 
@@ -37,11 +43,11 @@ $ npm install native-form-validation
 <script src="https://cdn.jsdelivr.net/npm/native-form-validation@1/dist/formvalidation.min.js"></script>
 
 <!-- Get patch fixes within a minor version -->
-<script src="https://cdn.jsdelivr.net/npm/native-form-validation@1.0/dist/formvalidation.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/native-form-validation@1.1/dist/formvalidation.min.js"></script>
 
 <!-- Get a specific version -->
 <!-- Recommended for production sites! -->
-<script src="https://cdn.jsdelivr.net/npm/native-form-validation@1.0.1/dist/formvalidation.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/native-form-validation@1.1.0/dist/formvalidation.min.js"></script>
 ```
 
 #### Usage
@@ -72,11 +78,19 @@ form.rules({
     }
 });
 
-// Validate
+// Validate all
 form.validate();
 
-// is Valid
+// Determine is Valid all
 if(form.isValid()) {
+    // run your code
+}
+
+// Validate per element
+form.element('username').validate();
+
+// Determine is Valid per element
+if(form.element('username').isValid()) {
     // run your code
 }
 ```
@@ -89,6 +103,7 @@ if(form.isValid()) {
 - [form.validate(callback)](#formvalidatecallback) - Make validation.
 - [form.isValid()](#formisvalid) - Determine if validation has valid or not.
 - [form.element(id)](#formelementid) - Make validation for single element.
+- [form.reset()](#formreset) - Reset the form validation automatically.
 
 
 #### form.rules(options)
@@ -167,6 +182,15 @@ input.addEventListener('blur', function(e){
 $('#username').on('blur', function() {
   form.element('username').validate();
 });
+```
+
+> [Back to method](#method)
+
+### form.reset()
+This will reset all error message on your form.
+Example:
+```javascript
+form.reset();
 ```
 
 > [Back to method](#method)
