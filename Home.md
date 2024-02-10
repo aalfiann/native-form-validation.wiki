@@ -13,7 +13,7 @@ So here is the reason why `native-form-validation` was created:
 - Lightweight (minified and gzipped size only **1Kb**).
 - No hidden or silent magic in submit.
 - Native (work for most all JavaScript UI framework).
-- Build to follow ES5 Standard ([support for old browser](https://caniuse.com/#search=es5)).
+- Build to follow ES5/ES6 Standard ([support for old browser](https://caniuse.com/#search=es5)).
 
 > [Back to top](#table-of-contents)
 
