@@ -210,6 +210,6 @@ form.reset();
 ### Live Example
 I have made two basic examples with `Bootstrap 4` on JSFiddle. Hope this will make easier you to understand.  
 - [Simple](https://jsfiddle.net/aalfiann/6r4mtcfe/27/)
-- [Advanced](https://jsfiddle.net/aalfiann/bu96o51t/15/)
+- [Advanced](https://jsfiddle.net/aalfiann/bu96o51t/17/)
 
 > [Back to top](#table-of-contents)
