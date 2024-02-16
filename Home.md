@@ -188,7 +188,8 @@ $('#username').on('blur', function() {
 > [Back to method](#method)
 
 ### form.setCustomError(errMessage)
-This will create a new custom error message for single element.
+This will create a new custom error message for single element.  
+
 Example:
 ```javascript
 form.setCustomError(errMessage);
@@ -197,7 +198,8 @@ form.setCustomError(errMessage);
 > [Back to method](#method)
 
 ### form.reset()
-This will reset all error message on your form.
+This will reset all error message on your form.  
+
 Example:
 ```javascript
 form.reset();
