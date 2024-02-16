@@ -103,7 +103,7 @@ if(form.element('username').isValid()) {
 - [form.validate(callback)](#formvalidatecallback) - Make validation.
 - [form.isValid()](#formisvalid) - Determine if validation has valid or not.
 - [form.element(id)](#formelementid) - Make validation for single element.
-- [form.setCustomError(errMessage)](#formsetcustomerror) - Set custom error message for single element.
+- [form.setCustomError(errMessage)](#formsetcustomerrorerrmessage) - Set custom error message for single element.
 - [form.reset()](#formreset) - Reset the form validation automatically.
 
 
