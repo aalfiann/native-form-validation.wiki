@@ -103,6 +103,7 @@ if(form.element('username').isValid()) {
 - [form.validate(callback)](#formvalidatecallback) - Make validation.
 - [form.isValid()](#formisvalid) - Determine if validation has valid or not.
 - [form.element(id)](#formelementid) - Make validation for single element.
+- [form.setCustomError(errMessage)](#formsetcustomerror) - Set custom error message for single element.
 - [form.reset()](#formreset) - Reset the form validation automatically.
 
 
@@ -182,6 +183,15 @@ input.addEventListener('blur', function(e){
 $('#username').on('blur', function() {
   form.element('username').validate();
 });
+```
+
+> [Back to method](#method)
+
+### form.setCustomError(errMessage)
+This will create a new custom error message for single element.
+Example:
+```javascript
+form.setCustomError(errMessage);
 ```
 
 > [Back to method](#method)
