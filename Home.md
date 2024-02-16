@@ -4,7 +4,7 @@ Welcome to the `native-form-validation` wiki!
 - [Why I should use this?](#why-i-should-use-this)
 - [Getting Started](#getting-started)
 - [Method](#method)
-- [Live Example](#live-example) - [JSFiddle](https://jsfiddle.net/aalfiann/6r4mtcfe/27/)
+- [Live Example](#live-example)
 
 ### Why I should use this?
 There is a lot of `Form Validation`, but mostly of them was created for `jQuery` and too bloated.  
@@ -43,11 +43,11 @@ import FormValidation from 'native-form-validation';
 <script src="https://cdn.jsdelivr.net/npm/native-form-validation@1/dist/formvalidation.min.js"></script>
 
 <!-- Get patch fixes within a minor version -->
-<script src="https://cdn.jsdelivr.net/npm/native-form-validation@1.1/dist/formvalidation.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/native-form-validation@1.2/dist/formvalidation.min.js"></script>
 
 <!-- Get a specific version -->
 <!-- Recommended for production sites! -->
-<script src="https://cdn.jsdelivr.net/npm/native-form-validation@1.1.1/dist/formvalidation.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/native-form-validation@1.2.1/dist/formvalidation.min.js"></script>
 ```
 
 #### Usage
@@ -196,6 +196,8 @@ form.reset();
 > [Back to method](#method)
 
 ### Live Example
-I have made simple live example with `Bootstrap 4`. Hope this will make easier you to understand. Check this [link JSFiddle](https://jsfiddle.net/aalfiann/6r4mtcfe/27/)
+I have made simple live example with `Bootstrap 4`. Hope this will make easier you to understand.  
+- [Simple](https://jsfiddle.net/aalfiann/6r4mtcfe/27/)
+- [Advanced](https://jsfiddle.net/aalfiann/bu96o51t/15/)
 
 > [Back to top](#table-of-contents)
