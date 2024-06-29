@@ -100,6 +100,8 @@ if(form.element('username').isValid()) {
 ### Method
 - [form.rules(options)](#formrulesoptions) - Set the rules for validation.
 - [Options in form.rules)](#options-in-formrules) - Describe the available options in `form.rules()`.
+- [form.add(id, objRules)](#formaddid-objrules) - Add a rule.
+- [form.remove(id)](#formremoveid) - Remove a rule.
 - [form.validate(callback)](#formvalidatecallback) - Make validation.
 - [form.isValid()](#formisvalid) - Determine if validation has valid or not.
 - [form.element(id)](#formelementid) - Make validation for single element.
@@ -137,6 +139,43 @@ Based from example above, now we explain the available options in `form.rules()`
 - **errorAddClass** {object} : Add custom error class into element. [`optional`]
 - **regex** {regex} : Create validation based on regex. See this [example](#live-example). [`optional`]
 - **method** {function} : Create custom validation without regex. See this [example](#live-example). [`optional`]
+
+> [Back to method](#method)
+
+### form.add(id, objRules)
+Add a rule
+
+- **id** {string} : the name of element id.
+- **objRules** {object} : the option rule per id.
+
+Example:
+```javascript
+form.add('address', {
+  required: true,
+  message: 'Address must be min 10 chars!',
+  minLength: 10,
+  errorPlace: 'address-error',
+  errorAddClass: {
+    address_group: 'has-danger',
+    address: 'is-invalid'
+  }
+})
+```
+
+> [Back to method](#method)
+
+### form.remove(id)
+Remove a rule
+
+- **id** {string | string[]} : the name of element id.
+
+Example:
+```javascript
+form.remove('address');
+
+// or
+form.remove(['email', 'address']);
+```
 
 > [Back to method](#method)
 
